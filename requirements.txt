@@ -1,0 +1,29 @@
+# Resume Ranking using Deep Learning - Phase I + Phase II
+# Install:  pip install -r requirements.txt
+#
+# GPU (NVIDIA, e.g. RTX 3050): install PyTorch WITH CUDA first, otherwise pip installs the CPU-only build:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+#   (or copy the exact command from https://pytorch.org/get-started/locally/)
+# The notebook's "Phase II · Setup" cell also does this automatically.
+
+# ---- Phase I: parsing, EDA, pairs, baselines ----
+numpy>=2.0
+pandas>=2.2,<3
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.9
+pdfplumber>=0.11
+pillow>=10.0
+pyarrow>=16.0
+numexpr>=2.10
+bottleneck>=1.4
+
+# ---- Phase II: BERT fine-tuning, evaluation, real job descriptions, demo ----
+torch>=2.3
+transformers>=4.46
+datasets>=3.0
+accelerate>=1.0
+tqdm>=4.66
+
+# ---- Running the notebook in VS Code / Jupyter ----
+ipykernel>=6.29

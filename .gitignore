@@ -1,0 +1,38 @@
+# Virtual environment
+DLvenv/
+.DLvenv/
+env/
+Lib/
+
+# Dataset (download from Kaggle, see README)
+archive/
+*.zip
+
+# Trained BERT models (about 440 MB each, recreated by the notebook)
+outputs_phase2/models/
+outputs_phase2/phase3/models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Hugging Face and PyTorch caches
+.cache/
+huggingface/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors and OS
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
